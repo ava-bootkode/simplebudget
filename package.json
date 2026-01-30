@@ -1,0 +1,31 @@
+{
+  "name": "simplebudget",
+  "version": "1.0.0",
+  "description": "The simplest budget tracker for everyone — no signup, no internet, just you and your money",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8080"
+  },
+  "keywords": [
+    "budget",
+    "finance",
+    "tracker",
+    "offline",
+    "privacy",
+    "simple",
+    "senior-friendly",
+    "accessibility",
+    "no-signup",
+    "html-only"
+  ],
+  "author": "BootKode Technologies <ava@bootkode.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ava-bootkode/simplebudget.git"
+  },
+  "homepage": "https://github.com/ava-bootkode/simplebudget#readme",
+  "bugs": {
+    "url": "https://github.com/ava-bootkode/simplebudget/issues"
+  }
+}
